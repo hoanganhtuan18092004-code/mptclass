@@ -13,8 +13,9 @@ Trang quản lý lớp học của **Lớp Toán cô Phan Tuyết**: điểm dan
 
 ## Trạng thái
 
-- **Hiện tại:** bản chạy trên Claude (dữ liệu lưu trên Claude, đăng nhập bằng tài khoản Claude).
-- **Bước tiếp theo:** chuyển sang Firebase (lưu dữ liệu + đăng nhập email/mật khẩu, quên mật khẩu qua mail), thêm link riêng cho phụ huynh, đưa lên Vercel và gắn tên miền riêng.
+- **Hiện tại:** dữ liệu lưu trên Firebase (dự án `mptclass-7bff8`, Firestore ở Singapore). Đăng nhập bằng email/mật khẩu, có quên mật khẩu qua mail, tự đăng xuất sau 60 phút không dùng.
+- Chỉ các tài khoản có UID trong quy tắc Firestore mới đọc/ghi được dữ liệu.
+- **Bước tiếp theo:** đưa lên Vercel, thêm link riêng cho phụ huynh, gắn tên miền riêng.
 
 ## Lưu ý
 
